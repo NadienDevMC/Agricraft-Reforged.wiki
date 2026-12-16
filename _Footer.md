@@ -1,0 +1,1 @@
+AgriCraft Reforged **1.0.0** · Minecraft **1.21.1** · English player documentation · Defaults can be overridden by modpacks. [Module index](https://github.com/NadienDevMC/AgriCraft-Reforged/wiki/Compatibility-Overview) · [Sources and scope](https://github.com/NadienDevMC/AgriCraft-Reforged/wiki/About-These-Guides)
